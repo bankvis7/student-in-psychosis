@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 380">
+  <!-- Floor shadow -->
+  <ellipse cx="70" cy="375" rx="44" ry="6" fill="rgba(0,0,0,0.35)"/>
+  <!-- Dark boots -->
+  <rect x="30" y="346" width="32" height="30" rx="8" fill="#150e08"/>
+  <rect x="78" y="346" width="32" height="30" rx="8" fill="#150e08"/>
+  <rect x="28" y="366" width="36" height="8" rx="3" fill="#0a0800"/>
+  <rect x="76" y="366" width="36" height="8" rx="3" fill="#0a0800"/>
+  <!-- Dark trousers -->
+  <rect x="28" y="274" width="34" height="80" rx="11" fill="#1a1a20"/>
+  <rect x="78" y="274" width="34" height="80" rx="11" fill="#1a1a20"/>
+  <!-- Long dark coat body -->
+  <path d="M8 142 L8 310 Q8 322 20 322 L120 322 Q132 322 132 310 L132 142 Z" fill="#1a1820"/>
+  <!-- Coat details: vent at bottom -->
+  <path d="M8 280 L8 322 Q8 322 20 322 L40 322 L40 280 Z" fill="#141218"/>
+  <path d="M132 280 L132 322 Q132 322 120 322 L100 322 L100 280 Z" fill="#141218"/>
+  <!-- Coat lapels (sharp) -->
+  <polygon points="70,142 46,172 70,190" fill="#2a2830"/>
+  <polygon points="70,142 94,172 70,190" fill="#2a2830"/>
+  <!-- Coat button row -->
+  <circle cx="70" cy="210" r="3" fill="#0a0808"/>
+  <circle cx="70" cy="228" r="3" fill="#0a0808"/>
+  <circle cx="70" cy="246" r="3" fill="#0a0808"/>
+  <!-- Left arm (raised, elbow out) -->
+  <path d="M8 148 Q-8 160 -10 196 Q-10 214 2 216 L18 216 Q20 198 24 172 Z" fill="#1a1820"/>
+  <ellipse cx="4" cy="220" rx="12" ry="13" fill="#5a4030"/>
+  <!-- Right arm (hanging, coat pocket) -->
+  <path d="M132 148 Q148 162 150 200 Q150 218 138 218 L124 218 Q122 200 120 174 Z" fill="#1a1820"/>
+  <ellipse cx="140" cy="222" rx="12" ry="12" fill="#5a4030"/>
+  <!-- Neck -->
+  <rect x="61" y="116" width="18" height="28" rx="5" fill="#5a4030"/>
+  <!-- Head -->
+  <ellipse cx="70" cy="82" rx="34" ry="38" fill="#5a4030"/>
+  <!-- Ears -->
+  <ellipse cx="36" cy="84" rx="7" ry="10" fill="#4a3020"/>
+  <ellipse cx="104" cy="84" rx="7" ry="10" fill="#4a3020"/>
+  <!-- Hood pulled up, framing face -->
+  <path d="M8 142 Q6 80 36 56 Q50 50 70 50 Q90 50 104 56 Q134 80 132 142 Q112 100 70 98 Q28 100 8 142 Z" fill="#1a1820"/>
+  <!-- Hood inner edge (lighter) -->
+  <path d="M28 120 Q36 84 70 78 Q104 84 112 120 Q95 104 70 102 Q45 104 28 120 Z" fill="#22202a"/>
+  <!-- Face in shadow from hood -->
+  <ellipse cx="70" cy="88" rx="32" ry="28" fill="rgba(0,0,0,0.25)"/>
+  <!-- Hair visible at sides (dark, long) -->
+  <path d="M28 116 Q20 130 22 154" stroke="#0e0a06" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M112 116 Q120 130 118 154" stroke="#0e0a06" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- Eyebrows (heavy, menacing) -->
+  <path d="M46 73 Q55 67 66 72" stroke="#1a0e04" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M74 72 Q85 67 94 73" stroke="#1a0e04" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Eye whites (narrowed, suspicious) -->
+  <ellipse cx="56" cy="82" rx="10" ry="8" fill="white" opacity="0.9"/>
+  <ellipse cx="84" cy="82" rx="10" ry="8" fill="white" opacity="0.9"/>
+  <!-- Eyelid (hooded/narrowed look) -->
+  <path d="M46 79 Q56 76 66 79" stroke="#1a0e04" stroke-width="2.5" fill="rgba(26,14,4,0.4)" stroke-linecap="round"/>
+  <path d="M74 79 Q84 76 94 79" stroke="#1a0e04" stroke-width="2.5" fill="rgba(26,14,4,0.4)" stroke-linecap="round"/>
+  <!-- Iris (dark amber, untrustworthy) -->
+  <ellipse cx="56" cy="83" rx="7" ry="6" fill="#6a4010"/>
+  <ellipse cx="84" cy="83" rx="7" ry="6" fill="#6a4010"/>
+  <!-- Pupil (dilated) -->
+  <ellipse cx="56" cy="83" rx="5" ry="5" fill="#050300"/>
+  <ellipse cx="84" cy="83" rx="5" ry="5" fill="#050300"/>
+  <!-- Eye shine (dim) -->
+  <circle cx="59" cy="80" r="1.5" fill="white" opacity="0.7"/>
+  <circle cx="87" cy="80" r="1.5" fill="white" opacity="0.7"/>
+  <!-- Nose -->
+  <path d="M66 96 Q70 103 74 96" stroke="#8a6040" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Mouth — tight scowl/smirk -->
+  <path d="M62 110 Q70 112 78 110" stroke="#6a4020" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- Heavy stubble -->
+  <ellipse cx="70" cy="112" rx="16" ry="8" fill="#2a1808" opacity="0.35"/>
+  <ellipse cx="58" cy="106" rx="7" ry="5" fill="#2a1808" opacity="0.2"/>
+  <ellipse cx="82" cy="106" rx="7" ry="5" fill="#2a1808" opacity="0.2"/>
+  <!-- Scar detail (subtle) -->
+  <line x1="78" y1="78" x2="82" y2="90" stroke="#7a5030" stroke-width="1.5" opacity="0.5"/>
+</svg>

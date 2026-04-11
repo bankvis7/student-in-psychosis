@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 380">
+  <!-- Floor shadow -->
+  <ellipse cx="70" cy="375" rx="44" ry="6" fill="rgba(0,0,0,0.22)"/>
+  <!-- Shoes -->
+  <rect x="34" y="354" width="30" height="20" rx="10" fill="#1a1a2e"/>
+  <rect x="76" y="354" width="30" height="20" rx="10" fill="#1a1a2e"/>
+  <!-- Trousers -->
+  <rect x="32" y="278" width="32" height="84" rx="11" fill="#2d4268"/>
+  <rect x="76" y="278" width="32" height="84" rx="11" fill="#2d4268"/>
+  <!-- Blazer body -->
+  <path d="M16 150 L16 290 Q16 298 25 298 L115 298 Q124 298 124 290 L124 150 Z" fill="#4a6fa5"/>
+  <!-- Shirt collar -->
+  <rect x="57" y="136 " width="26" height="18" rx="3" fill="#eeeeee"/>
+  <!-- Lapels -->
+  <polygon points="70,150 53,178 70,192" fill="#dde3ee"/>
+  <polygon points="70,150 87,178 70,192" fill="#dde3ee"/>
+  <!-- Red tie -->
+  <polygon points="67,154 73,154 71.5,196 70,204 68.5,196" fill="#b03030"/>
+  <!-- Left arm -->
+  <path d="M16 158 Q2 174 0 214 Q0 230 11 230 L23 230 Q26 212 28 186 Z" fill="#4a6fa5"/>
+  <ellipse cx="11" cy="234" rx="12" ry="13" fill="#fdc998"/>
+  <!-- Right arm -->
+  <path d="M124 158 Q138 174 140 214 Q140 230 129 230 L117 230 Q114 212 112 186 Z" fill="#4a6fa5"/>
+  <ellipse cx="129" cy="234" rx="12" ry="13" fill="#fdc998"/>
+  <!-- Neck -->
+  <rect x="60" y="118" width="20" height="24" rx="5" fill="#fdc998"/>
+  <!-- Head -->
+  <ellipse cx="70" cy="86" rx="36" ry="40" fill="#fdc998"/>
+  <!-- Ears -->
+  <ellipse cx="34" cy="88" rx="7" ry="10" fill="#f0b888"/>
+  <ellipse cx="106" cy="88" rx="7" ry="10" fill="#f0b888"/>
+  <!-- Hair back -->
+  <ellipse cx="70" cy="60" rx="38" ry="27" fill="#2c1a08"/>
+  <!-- Hair crown -->
+  <path d="M33 82 Q32 40 70 34 Q108 40 107 82 Q97 54 70 52 Q43 54 33 82 Z" fill="#2c1a08"/>
+  <!-- Hair side strands -->
+  <path d="M33 78 Q24 90 27 116" stroke="#2c1a08" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <path d="M107 78 Q116 90 113 116" stroke="#2c1a08" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <!-- Bangs -->
+  <path d="M42 68 Q52 52 64 64" stroke="#2c1a08" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M54 61 Q65 48 74 58" stroke="#2c1a08" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Eyebrows -->
+  <path d="M51 73 Q60 68 69 72" stroke="#2c1a08" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M71 72 Q80 68 89 73" stroke="#2c1a08" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- Eye whites -->
+  <ellipse cx="56" cy="87" rx="10" ry="11" fill="white"/>
+  <ellipse cx="84" cy="87" rx="10" ry="11" fill="white"/>
+  <!-- Upper lash line -->
+  <path d="M46 83 Q56 80 66 83" stroke="#111" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M74 83 Q84 80 94 83" stroke="#111" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Iris -->
+  <ellipse cx="56" cy="88" rx="7" ry="8" fill="#2a4a9a"/>
+  <ellipse cx="84" cy="88" rx="7" ry="8" fill="#2a4a9a"/>
+  <!-- Pupil -->
+  <ellipse cx="56" cy="88" rx="4.5" ry="6" fill="#0d0d1a"/>
+  <ellipse cx="84" cy="88" rx="4.5" ry="6" fill="#0d0d1a"/>
+  <!-- Eye shine -->
+  <circle cx="59" cy="84" r="2.5" fill="white"/>
+  <circle cx="87" cy="84" r="2.5" fill="white"/>
+  <circle cx="54" cy="91" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="82" cy="91" r="1.5" fill="white" opacity="0.5"/>
+  <!-- Nose -->
+  <path d="M67 102 Q70 108 73 102" stroke="#c08060" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Mouth — neutral, slight worry -->
+  <path d="M62 115 Q70 119 78 115" stroke="#b06050" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- Blush -->
+  <ellipse cx="44" cy="99" rx="8" ry="5" fill="#e07060" opacity="0.18"/>
+  <ellipse cx="96" cy="99" rx="8" ry="5" fill="#e07060" opacity="0.18"/>
+</svg>

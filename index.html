@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student in Psychosis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game">
+
+    <!-- Background layer -->
+    <div id="background"></div>
+
+    <!-- Character sprites -->
+    <div id="sprites">
+      <div class="sprite-slot" id="sprite-left">
+        <div class="sprite" id="char-left"></div>
+        <div class="sprite-label" id="label-left"></div>
+      </div>
+      <div class="sprite-slot" id="sprite-center">
+        <div class="sprite" id="char-center"></div>
+        <div class="sprite-label" id="label-center"></div>
+      </div>
+      <div class="sprite-slot" id="sprite-right">
+        <div class="sprite" id="char-right"></div>
+        <div class="sprite-label" id="label-right"></div>
+      </div>
+    </div>
+
+    <!-- Dialog area -->
+    <div id="dialog-area" onclick="handleDialogClick()">
+      <div id="speaker-name" class="hidden"></div>
+      <div id="dialog-text"></div>
+      <!-- Choice container (inside dialog) -->
+      <div id="choice-container" class="hidden"></div>
+      <div id="menu-bar">
+        <button id="btn-history" onclick="event.stopPropagation(); showHistory()">History</button>
+        <button id="btn-skip"    onclick="event.stopPropagation(); toggleSkip()">Skip</button>
+        <button id="btn-auto"   onclick="event.stopPropagation(); toggleAuto()">Auto</button>
+        <button id="btn-save"   onclick="event.stopPropagation(); saveGame()">Save</button>
+        <button id="btn-load"   onclick="event.stopPropagation(); loadGame()">Load</button>
+        <button id="btn-settings" onclick="event.stopPropagation(); showSettings()">Settings</button>
+        <button id="btn-menu"     onclick="event.stopPropagation(); goToMainMenu()">Menu</button>
+      </div>
+    </div>
+
+    <!-- Title screen overlay -->
+    <div id="title-screen">
+      <div id="title-content">
+        <div id="title-subtitle">A Visual Novel</div>
+        <h1 id="title-heading">Student in Psychosis</h1>
+        <p id="title-desc">
+          Follow a university student through a stressful day.<br>
+          Every choice shapes your story.
+        </p>
+        <div id="title-buttons">
+          <button class="title-btn primary" onclick="startGame()">Start Game</button>
+          <button class="title-btn" onclick="loadGame()">Continue</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- History modal -->
+    <div id="history-modal" class="modal hidden" onclick="closeModal('history-modal')">
+      <div class="modal-box" onclick="event.stopPropagation()">
+        <div class="modal-title">History</div>
+        <div id="history-list"></div>
+        <button class="modal-close-btn" onclick="closeModal('history-modal')">Close</button>
+      </div>
+    </div>
+
+    <!-- Settings modal -->
+    <div id="settings-modal" class="modal hidden" onclick="closeModal('settings-modal')">
+      <div class="modal-box" onclick="event.stopPropagation()">
+        <div class="modal-title">Settings</div>
+        <div class="setting-row">
+          <label for="speed-slider">Text Speed</label>
+          <input type="range" id="speed-slider" min="5" max="80" value="30"
+            oninput="state.textSpeed = parseInt(this.value)">
+          <span id="speed-label">Normal</span>
+        </div>
+        <button class="modal-close-btn" onclick="closeModal('settings-modal')">Close</button>
+      </div>
+    </div>
+
+    <!-- Ending summary screen -->
+    <div id="ending-screen" class="hidden">
+      <div id="ending-scroll">
+        <div id="ending-inner">
+          <div id="ending-badge">Day Complete</div>
+          <h2 id="ending-title-text"></h2>
+          <p id="ending-subtitle-text"></p>
+
+          <div id="ending-score-section">
+            <div id="ending-score-label-row">
+              <span>Overall Wellbeing</span>
+              <span id="ending-score-pct"></span>
+            </div>
+            <div id="ending-score-track">
+              <div id="ending-score-fill"></div>
+            </div>
+          </div>
+
+          <div id="ending-stats-grid"></div>
+
+          <div id="ending-reflection-box">
+            <div class="ending-section-label">What This Tells You</div>
+            <p id="ending-reflection-text"></p>
+          </div>
+
+          <button id="ending-play-again" onclick="restartGame()">↺ Play Again</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Notification toast -->
+    <div id="notif" class="hidden"></div>
+
+  </div><!-- #game -->
+
+  <script src="story.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>

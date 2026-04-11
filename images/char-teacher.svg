@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 380">
+  <!-- Floor shadow -->
+  <ellipse cx="70" cy="375" rx="44" ry="6" fill="rgba(0,0,0,0.22)"/>
+  <!-- Shoes (low heels) -->
+  <rect x="36" y="352" width="28" height="20" rx="8" fill="#2a1a10"/>
+  <rect x="76" y="352" width="28" height="20" rx="8" fill="#2a1a10"/>
+  <!-- Pencil skirt -->
+  <rect x="34" y="272" width="72" height="86" rx="10" fill="#5a4a3a"/>
+  <!-- Professional blazer body -->
+  <path d="M14 148 L14 282 Q14 292 24 292 L116 292 Q126 292 126 282 L126 148 Z" fill="#6a5a48"/>
+  <!-- Blouse collar visible -->
+  <rect x="58" y="134" width="24" height="20" rx="3" fill="#f5f0e8"/>
+  <!-- Blazer lapels (sharper cut) -->
+  <polygon points="70,148 52,170 70,182" fill="#c8b89a"/>
+  <polygon points="70,148 88,170 70,182" fill="#c8b89a"/>
+  <!-- Small brooch -->
+  <circle cx="70" cy="160" r="5" fill="#d4a030"/>
+  <circle cx="70" cy="160" r="3" fill="#f0c050"/>
+  <!-- Left arm (holding papers slightly) -->
+  <path d="M14 155 Q1 168 0 208 Q0 224 11 224 L23 224 Q25 208 27 183 Z" fill="#6a5a48"/>
+  <!-- Papers in left hand -->
+  <rect x="-4" y="215" width="22" height="28" rx="2" fill="#f8f4ee" transform="rotate(-10 8 229)"/>
+  <line x1="0" y1="222" x2="16" y2="220" stroke="#ccc" stroke-width="1"/>
+  <line x1="0" y1="226" x2="15" y2="224" stroke="#ccc" stroke-width="1"/>
+  <!-- Right arm -->
+  <path d="M126 155 Q139 168 140 208 Q140 224 129 224 L117 224 Q115 208 113 183 Z" fill="#6a5a48"/>
+  <ellipse cx="130" cy="228" rx="12" ry="13" fill="#e8b878"/>
+  <!-- Neck -->
+  <rect x="60" y="116" width="20" height="24" rx="5" fill="#e8b878"/>
+  <!-- Head (slightly more angular, mature) -->
+  <ellipse cx="70" cy="82" rx="33" ry="38" fill="#e8b878"/>
+  <!-- Ears -->
+  <ellipse cx="37" cy="84" rx="6" ry="9" fill="#d8a868"/>
+  <ellipse cx="103" cy="84" rx="6" ry="9" fill="#d8a868"/>
+  <!-- Small earrings -->
+  <circle cx="37" cy="80" r="3" fill="#d4a030"/>
+  <circle cx="103" cy="80" r="3" fill="#d4a030"/>
+  <!-- Hair — grey, up in a bun -->
+  <!-- Back/base -->
+  <ellipse cx="70" cy="56" rx="34" ry="22" fill="#8a8a9a"/>
+  <!-- Crown shape -->
+  <path d="M37 76 Q36 36 70 30 Q104 36 103 76 Q94 50 70 48 Q46 50 37 76 Z" fill="#8a8a9a"/>
+  <!-- Hair pulled back sides -->
+  <path d="M37 74 Q30 82 33 100" stroke="#8a8a9a" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M103 74 Q110 82 107 100" stroke="#8a8a9a" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Bun on top -->
+  <ellipse cx="70" cy="38" rx="14" ry="12" fill="#9a9aaa"/>
+  <ellipse cx="70" cy="36" rx="10" ry="9" fill="#8a8a9a"/>
+  <!-- Bun detail line -->
+  <path d="M61 36 Q70 30 79 36" stroke="#6a6a7a" stroke-width="1.5" fill="none"/>
+  <!-- A few stray wisps -->
+  <path d="M38 76 Q32 68 36 58" stroke="#9a9aaa" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <!-- Eyebrows (slightly stern, arched) -->
+  <path d="M50 70 Q59 65 69 68" stroke="#6a6050" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M71 68 Q81 65 90 70" stroke="#6a6050" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- Glasses frames -->
+  <rect x="46" y="79" width="22" height="16" rx="5" fill="none" stroke="#4a3a28" stroke-width="2.5"/>
+  <rect x="72" y="79" width="22" height="16" rx="5" fill="none" stroke="#4a3a28" stroke-width="2.5"/>
+  <line x1="68" y1="87" x2="72" y2="87" stroke="#4a3a28" stroke-width="2"/>
+  <line x1="46" y1="87" x2="42" y2="85" stroke="#4a3a28" stroke-width="2"/>
+  <line x1="94" y1="87" x2="98" y2="85" stroke="#4a3a28" stroke-width="2"/>
+  <!-- Glass tint -->
+  <rect x="47" y="80" width="20" height="14" rx="4" fill="#c8d8e8" opacity="0.25"/>
+  <rect x="73" y="80" width="20" height="14" rx="4" fill="#c8d8e8" opacity="0.25"/>
+  <!-- Eye whites (behind glasses) -->
+  <ellipse cx="57" cy="87" rx="8" ry="8" fill="white" opacity="0.9"/>
+  <ellipse cx="83" cy="87" rx="8" ry="8" fill="white" opacity="0.9"/>
+  <!-- Iris (warm brown) -->
+  <ellipse cx="57" cy="87" rx="5.5" ry="6" fill="#7a5030"/>
+  <ellipse cx="83" cy="87" rx="5.5" ry="6" fill="#7a5030"/>
+  <!-- Pupil -->
+  <ellipse cx="57" cy="87" rx="3.5" ry="4.5" fill="#1a0a00"/>
+  <ellipse cx="83" cy="87" rx="3.5" ry="4.5" fill="#1a0a00"/>
+  <!-- Eye shine -->
+  <circle cx="59" cy="84" r="1.8" fill="white"/>
+  <circle cx="85" cy="84" r="1.8" fill="white"/>
+  <!-- Nose (more defined) -->
+  <path d="M66 100 Q70 107 74 100" stroke="#b08050" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Mouth — composed, slight smile -->
+  <path d="M63 113 Q70 117 77 113" stroke="#a06040" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- Subtle wrinkle lines (mature) -->
+  <path d="M44 102 Q42 106 44 110" stroke="#c09870" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M96 102 Q98 106 96 110" stroke="#c09870" stroke-width="1" fill="none" opacity="0.4"/>
+</svg>

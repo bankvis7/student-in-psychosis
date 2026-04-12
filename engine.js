@@ -1,4 +1,4 @@
-// engine.js — Visual Novel Engine for "Student in Psychosis"
+// engine.js — Visual Novel Engine for "Decision Lab"
 
 // ─── State ─────────────────────────────────────────────────────────────────
 

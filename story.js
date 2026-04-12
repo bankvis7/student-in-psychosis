@@ -1,4 +1,4 @@
-// story.js — All scene data for "Student in Psychosis"
+// story.js — All scene data for "Decision Lab"
 // Each scene: { id, background, characters[], speaker, text, next?, choices[]?, stats? }
 // choices[]: { label, next, stats? }
 // stats: object with deltas for stress, academic, relationships, selfEsteem

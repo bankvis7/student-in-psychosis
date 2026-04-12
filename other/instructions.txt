@@ -1,0 +1,42 @@
+This is a branching story/narrative game focused on social psychology and cognitive behavioral therapy where the player faces stressful situtations and uses CBT step to make better choiceshe player faces stressful situtations and uses CBT step to make better choices
+
+An interactive narrative game that follows a university student through a stressful day, where players make choices about studying, social life, academic honesty, risk behaviors, and self‑care, seeing how different decisions shape stress, relationships, and future outcomes.
+2. Rationale
+Many students cope with academic stress through avoidance, procrastination, or risky behaviors such as doomscrolling, shoplifting, or substance use.
+A branching-story game lets players safely explore consequences of unethical choices (sabotaging a friend, cheating, shoplifting, blaming others) versus prosocial coping (asking for help, joining clubs, reporting wrongdoing).
+Experiencing these outcomes can increase awareness of cognitive distortions, peer pressure, and moral decision-making in everyday campus life, supporting reflection and discussion in a social psychology context.
+3. Objectives
+By the end of the game, players will be able to:
+Identify common social and cognitive factors that influence their everyday decisions under stress (e.g., peer pressure, conformity, social comparison, self‑serving bias).
+Reflect on the short‑ and long‑term consequences of different coping strategies (avoidance, sabotage, risk‑taking vs. help‑seeking, self‑care).
+Practice choosing healthier responses to stress in academic and social situations.
+Increase empathy for peers facing similar pressures by seeing multiple perspectives and endings.
+4. Target group
+Primary: University or late high‑school students who experience academic stress and social pressure.
+Secondary: Instructors or counselors who can use the game as a discussion tool in social psychology, ethics, or life‑skills classes.
+5. Details
+Design
+Format: 2D branching narrative “visual novel” or text‑based web/app game.
+Setting: A typical day in a university or high‑school environment (morning class, lunch, afternoon class, after‑school, evening at home).
+Core mechanic: At key moments the player chooses between options such as: attend lecture vs skip class, study vs play games, accept failing grade vs sabotage friend, join club vs hang out with delinquent group, shoplift vs refuse, report drug dealer vs turn a blind eye, doomscroll vs healthy bedtime routine.
+Feedback: Each decision slightly changes visible variables (stress level, academic status, relationships, self‑esteem) and leads to different narrative branches and endings (e.g., burnout, disciplinary action, repaired relationships, healthier habits).
+Process of development
+Map the full decision tree using your current flow (morning → class → lunch → failing grade → after‑school → way home → home → bedtime), including all choices already listed in your draft.
+Tag each decision with relevant social‑psych concepts (e.g., peer pressure in shoplifting, social comparison in sabotaging a high‑achieving friend, diffusion of responsibility when witnessing drug dealing).
+Write short dialogue and outcomes for each branch, making sure consequences feel realistic but not overly dramatic.
+Prototype using simple tools (Google Slides with hyperlinks, Twine, or a basic web/app framework).
+Playtest with classmates, gather feedback on clarity, realism, and emotional impact, then revise choices and endings.
+Contributions
+Society:
+Encourages reflection on ethical decision‑making, empathy, and responsibility among young people.
+Provides a safe space to “try out” risky or unethical choices and see consequences without real‑life harm.
+Economy / education:
+Can be reused as a low‑cost digital teaching tool in psychology or guidance classes.
+Supports soft skills that are valuable for academic success and employability (self‑regulation, problem solving, teamwork discussion).
+Environment (optional angle):
+Digital format reduces need for printed worksheets and physical materials.
+Some branches can involve choices about minor environmental behaviors (e.g., littering vs cleaning up with friends) to connect personal ethics to wider social responsibility.
+How it works in practice:
+Students play individually or in small groups on computers or phones.
+After playing, they fill in a reflection sheet linking their choices to social psychology theories (e.g., cognitive dissonance, obedience, conformity, bystander effect) and discussing what they would do differently in real life.
+
